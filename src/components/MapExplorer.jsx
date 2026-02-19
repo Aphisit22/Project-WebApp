@@ -60,7 +60,6 @@ export default function MapExplorer({ cafes, onSelectCafe }) {
                     {cafes.map(cafe => (
                         <button
                             key={cafe.id}
-                            onClick={() => onSelectCafe(cafe)}
                             onMouseEnter={() => setHoveredCafe(cafe)}
                             className={`w-full text-left p-3 rounded-xl border transition-all duration-300 group ${hoveredCafe?.id === cafe.id
                                     ? 'bg-[#B026FF]/10 border-[#B026FF]/30'
